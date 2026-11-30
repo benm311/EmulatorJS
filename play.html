@@ -10,6 +10,7 @@
       window.EJS_player = '#game';
       window.EJS_core = 'nes';   // change to snes, gba, segaMD...
       window.EJS_gameUrl = this.files[0];
+      window.EJS_gameName = this.files[0].name.replace(/\.[^.]+$/, '');
       window.EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/';
       const s = document.createElement('script');
       s.src = window.EJS_pathtodata + 'loader.js';
